@@ -16,30 +16,35 @@ function normalize(text) {
   return text.normalize("NFKC").toLocaleLowerCase("zh-CN").trim();
 }
 
-function setImage(card, project, category) {
-  const image = card.querySelector("img");
-  const label = card.querySelector(".art-label");
+function createExternalLink(url, label) {
+  if (!/^https?:\/\//i.test(url)) return document.createTextNode(label);
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.target = "_blank";
+  anchor.rel = "noopener noreferrer";
+  anchor.textContent = label;
+  return anchor;
+}
+
+function setImage(card, picture) {
+  if (!picture?.src) return;
+  const media = card.querySelector(".card-art");
+  const image = media.querySelector("img");
   const credit = card.querySelector(".image-credit");
-
-  function useCategoryCover() {
-    label.textContent = "玩法配图";
-    image.alt = "";
-    image.src = category.cover;
+  media.hidden = false;
+  image.alt = picture.alt || "";
+  image.referrerPolicy = "no-referrer";
+  image.addEventListener("error", () => {
+    media.hidden = true;
     credit.hidden = true;
+  }, { once: true });
+  image.src = picture.src;
+  if (!picture.credit) return;
+  credit.append("图源 · ", createExternalLink(picture.creditUrl, picture.credit));
+  if (picture.license) {
+    credit.append(" · ", createExternalLink(picture.license.url, picture.license.label));
   }
-
-  if (project.image?.src) {
-    label.textContent = "作品图片";
-    image.alt = project.image.alt || "";
-    if (project.image.credit) {
-      credit.textContent = `图片来源 · ${project.image.credit}`;
-      credit.hidden = false;
-    }
-    image.addEventListener("error", useCategoryCover, { once: true });
-    image.src = project.image.src;
-  } else {
-    useCategoryCover();
-  }
+  credit.hidden = false;
 }
 
 function createProjectCard(project) {
@@ -51,17 +56,13 @@ function createProjectCard(project) {
   card.querySelector(".card-title").textContent = project.title;
   card.querySelector(".card-author").textContent = project.author;
   card.querySelector(".card-description").textContent = project.description;
-  setImage(card, project, category);
+  setImage(card, project.image);
 
   const links = card.querySelector(".card-links");
   for (const link of project.links) {
     if (!/^https?:\/\//i.test(link.url)) continue;
-    const anchor = document.createElement("a");
+    const anchor = createExternalLink(link.url, link.label);
     const arrow = document.createElement("span");
-    anchor.href = link.url;
-    anchor.target = "_blank";
-    anchor.rel = "noopener noreferrer";
-    anchor.textContent = link.label;
     anchor.setAttribute("aria-label", `${project.title} · ${link.label}（新标签页）`);
     arrow.textContent = "↗";
     arrow.setAttribute("aria-hidden", "true");

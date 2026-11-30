@@ -2,28 +2,23 @@
   "categories": [
     {
       "id": "game",
-      "label": "猜字与闯关",
-      "cover": "assets/covers/game.webp"
+      "label": "猜字与闯关"
     },
     {
       "id": "practice",
-      "label": "书写与创作",
-      "cover": "assets/covers/practice.webp"
+      "label": "书写与创作"
     },
     {
       "id": "sound",
-      "label": "笔迹与声音",
-      "cover": "assets/covers/sound.webp"
+      "label": "笔迹与声音"
     },
     {
       "id": "gallery",
-      "label": "读帖与展览",
-      "cover": "assets/covers/gallery.webp"
+      "label": "读帖与展览"
     },
     {
       "id": "style",
-      "label": "书家与风格",
-      "cover": "assets/covers/style.webp"
+      "label": "书家与风格"
     }
   ],
   "projects": [
@@ -46,7 +41,8 @@
       "image": {
         "src": "assets/projects/su-shis-undo.webp",
         "alt": "《寒食帖》原帖局部，三处墨迹上标着找字题的候选编号。",
-        "credit": "布丁采样🍮 · 《苏轼的撤销键》原帖配图"
+        "credit": "布丁采样🍮 · 《苏轼的撤销键》原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0ae378000000002b006b95?xsec_token=ABfi1pNNL6_O43L6QlRuKfmdBa72dWhWPzVJTQhcj7Yeg=&xsec_source=pc_search&source=web_note_detail_r10"
       }
     },
     {
@@ -60,7 +56,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b094c5b000000001802a8da?xsec_token=ABHxzGmQ72yls-Balu9v_VvVHBm-wk4PHm0L1Gmo_ccXs=&xsec_source=pc_search&source=web_note_detail_r10"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/playing-with-ink.webp",
+        "alt": "《玩会儿墨》原帖封面，背景摆着多张墨迹互动作品卡。",
+        "credit": "cocomeragialla · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b094c5b000000001802a8da?xsec_token=ABHxzGmQ72yls-Balu9v_VvVHBm-wk4PHm0L1Gmo_ccXs=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "strokes-to-sound",
@@ -73,7 +75,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b0c3620000000002a00c668?xsec_token=ABijDCSA1emjxjTKC0skq3D5s1hqE34mcYPIGUO_JohoI=&xsec_source=pc_search&source=web_note_detail_r10"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/strokes-to-sound.webp",
+        "alt": "《落笔成音》原帖封面，上半部是执笔写字的插画，下半部展示作品界面。",
+        "credit": "Ai芝士-万能工具包 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0c3620000000002a00c668?xsec_token=ABijDCSA1emjxjTKC0skq3D5s1hqE34mcYPIGUO_JohoI=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "flipbook-history",
@@ -87,7 +95,13 @@
           "url": "https://www.rednote.com/discovery/item/6b09995a000000002b01e453?xsec_token=ABHxzGmQ72yls-Balu9v_Vvaui8xlz8-CeOPJ8JkLQpc8=&xsec_source=pc_search&source=web_note_detail_r10"
         }
       ],
-      "inApp": true
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/flipbook-history.webp",
+        "alt": "原帖封面展示深色背景上的三张中国书法史互动书页面。",
+        "credit": "贺也Haye · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b09995a000000002b01e453?xsec_token=ABHxzGmQ72yls-Balu9v_Vvaui8xlz8-CeOPJ8JkLQpc8=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "brush-personality",
@@ -101,7 +115,13 @@
           "url": "https://www.rednote.com/discovery/item/6b096ffa00000000250127d5?xsec_token=ABHxzGmQ72yls-Balu9v_VvazLXkjN5rUhxPkho5lcE6E=&xsec_source=pc_search&source=web_note_detail_r10"
         }
       ],
-      "inApp": true
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/brush-personality.webp",
+        "alt": "《执笔见心》原帖封面，正中为大字「心」和朱印。",
+        "credit": "笨笨的十一 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b096ffa00000000250127d5?xsec_token=ABHxzGmQ72yls-Balu9v_VvazLXkjN5rUhxPkho5lcE6E=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "where-characters-come-from",
@@ -114,7 +134,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b095f1c000000002a02b8bb?xsec_token=ABHxzGmQ72yls-Balu9v_VvQeD8IMsUd4-P1LgypLK3HU=&xsec_source=pc_search&source=web_note_detail_r10"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/where-characters-come-from.webp",
+        "alt": "《字从哪里来》的原帖截图，展示《黄州寒食诗帖》局部和书体选择。",
+        "credit": "Scarlett Claire · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b095f1c000000002a02b8bb?xsec_token=ABHxzGmQ72yls-Balu9v_VvQeD8IMsUd4-P1LgypLK3HU=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "restore-a-calligraphy-scroll",
@@ -128,7 +154,13 @@
           "url": "https://www.rednote.com/discovery/item/6b08368b0000000018038ae1?xsec_token=AB7LPkhCxjppBj2KAafQgmgwpxzVcTnIRCDoEVocEccEE=&xsec_source=pc_search&source=web_note_detail_r10"
         }
       ],
-      "inApp": true
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/restore-a-calligraphy-scroll.webp",
+        "alt": "《一笔修古帖》原帖封面，展示带修复评分的「永」字。",
+        "credit": "阿序今天乖吗 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b08368b0000000018038ae1?xsec_token=AB7LPkhCxjppBj2KAafQgmgwpxzVcTnIRCDoEVocEccEE=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "ink-score",
@@ -142,7 +174,13 @@
           "url": "https://www.rednote.com/discovery/item/6b0957f4000000002a01f04b?xsec_token=ABHxzGmQ72yls-Balu9v_VvXzVkRKV1G68g64yAshixGo=&xsec_source=pc_search&source=web_note_detail_r10"
         }
       ],
-      "inApp": true
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/ink-score.webp",
+        "alt": "《墨谱》原帖封面，展示宣纸风格的书写与听音入口。",
+        "credit": "懒大王の脑洞工坊 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0957f4000000002a01f04b?xsec_token=ABHxzGmQ72yls-Balu9v_VvXzVkRKV1G68g64yAshixGo=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "from-brush-to-rubbing",
@@ -155,7 +193,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b0ae2b5000000002a00c57b?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmaRGjBYd827DrBP7GGilL1U=&xsec_source=pc_share"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/from-brush-to-rubbing.webp",
+        "alt": "《从书丹到拓片》原帖封面，展示《曹全碑》《九成宫》等集字卡片。",
+        "credit": "不亿样的AI笔记 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0ae2b5000000002a00c57b?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmaRGjBYd827DrBP7GGilL1U=&xsec_source=pc_share"
+      }
     },
     {
       "id": "which-calligrapher",
@@ -168,7 +212,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b0bc594000000002903f0f1?source=webshare&xhsshare=pc_web&xsec_token=AB87_jGYwbByiNMuKht1VUjMT5XZLTKwAcPAKGA9zXD88=&xsec_source=pc_share"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/which-calligrapher.webp",
+        "alt": "《测测你是哪个书法家》原帖封面，展示「永」字及三位书家的名字。",
+        "credit": "赛博格物 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0bc594000000002903f0f1?source=webshare&xhsshare=pc_web&xsec_token=AB87_jGYwbByiNMuKht1VUjMT5XZLTKwAcPAKGA9zXD88=&xsec_source=pc_share"
+      }
     },
     {
       "id": "characters-from-antiquity",
@@ -181,7 +231,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b0818d8000000001802a803?xsec_token=AB7LPkhCxjppBj2KAafQgmg600ARov1S9EoOCEeJSKjWY=&xsec_source=pc_search&source=web_note_detail_r10"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/characters-from-antiquity.webp",
+        "alt": "《字从古来》原帖截图，展示游戏首页的字形图和开始游戏按钮。",
+        "credit": "最美的不是下雨天～ · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0818d8000000001802a803?xsec_token=AB7LPkhCxjppBj2KAafQgmg600ARov1S9EoOCEeJSKjWY=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     },
     {
       "id": "calligraphy-style-tool",
@@ -194,7 +250,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b0a42ff000000002a01f61d?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmbyZyDahwRzKXvSb1sI421Y=&xsec_source=pc_share"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-style-tool.webp",
+        "alt": "自定义书法风格工具的原帖封面，展示一幅生成的书法卷轴。",
+        "credit": "Cody的产品日记 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0a42ff000000002a01f61d?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmbyZyDahwRzKXvSb1sI421Y=&xsec_source=pc_share"
+      }
     },
     {
       "id": "walk-to-the-stele",
@@ -211,7 +273,17 @@
           "label": "本地预览说明",
           "url": "https://github.com/qiwei-ma/calligraphy-vibe-coding#%E6%9C%AC%E5%9C%B0%E9%A2%84%E8%A7%88"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/walk-to-the-stele.webp",
+        "alt": "《走到碑前》展出的《石门颂》拓片局部。",
+        "credit": "K.Y.K.Z.K. · 《石门颂》拓片照片（裁切、缩放）",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E9%97%A8%E5%8D%81%E4%B8%89%E5%93%81_%E7%9F%B3%E9%97%A8%E9%A2%82.jpg",
+        "license": {
+          "label": "CC BY-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      }
     },
     {
       "id": "four-seasons-golden-hook",
@@ -224,7 +296,13 @@
           "label": "小红书原帖",
           "url": "https://www.rednote.com/discovery/item/6b08ee660000000026012ba0?xsec_token=AB7LPkhCxjppBj2KAafQgmg5AmlXyEXTHh4VSvcC78Z-s=&xsec_source=pc_search&source=web_note_detail_r10"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/four-seasons-golden-hook.webp",
+        "alt": "《四季·金钩书帖》原帖游戏截图，钩起的金鱼跃出水面。",
+        "credit": "云岭之上 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b08ee660000000026012ba0?xsec_token=AB7LPkhCxjppBj2KAafQgmg5AmlXyEXTHh4VSvcC78Z-s=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
     }
   ]
 }
