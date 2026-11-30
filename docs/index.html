@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="书法 Vibe Coding 精选目录。按玩法浏览书法游戏、创作工具和互动展览，或按作品名与作者搜索。">
+    <meta name="theme-color" content="#f7f5ef">
+    <title>书法 Vibe Coding 精选目录</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/directory.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#directory">跳到作品目录</a>
+
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <a class="brand" href="./" aria-label="书法 Vibe Coding 首页">
+          <span class="brand-seal" aria-hidden="true">墨</span>
+          <span>书法 Vibe Coding</span>
+        </a>
+        <nav class="header-nav" aria-label="主导航">
+          <a href="https://github.com/qiwei-ma/awesome-calligraphy-vibe-coding">GitHub</a>
+          <a class="submit-link" href="https://github.com/qiwei-ma/awesome-calligraphy-vibe-coding/blob/main/CONTRIBUTING.md">提交作品 <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <h1 id="page-title">书法 <span lang="en">Vibe Coding</span><br>精选目录</h1>
+          <p>发现用 AI 辅助编程做出来的书法小游戏、创作工具和互动展览。</p>
+          <a class="browse-link" href="#directory">浏览作品 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/hero.webp" alt="书法工具与墨迹的创作配图" width="960" height="600" fetchpriority="high">
+        </figure>
+      </section>
+
+      <section class="directory" id="directory" aria-labelledby="directory-title">
+        <div class="directory-heading">
+          <h2 id="directory-title">作品目录</h2>
+          <div class="search-box" role="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <label class="visually-hidden" for="project-search">搜索作品名或作者</label>
+            <input id="project-search" type="search" placeholder="搜索作品名或作者" autocomplete="off" disabled>
+            <button id="clear-search" class="clear-search" type="button" aria-label="清除搜索" hidden>×</button>
+          </div>
+        </div>
+
+        <div class="directory-controls">
+          <div class="filters" id="category-filters" role="group" aria-label="按玩法筛选"></div>
+          <p class="result-count" id="result-count" role="status">正在加载目录…</p>
+        </div>
+
+        <div class="project-grid" id="project-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>没有找到符合条件的作品。</p>
+          <button id="reset-filters" class="browse-link" type="button">清除搜索和筛选</button>
+        </div>
+        <p class="load-error" id="load-error" hidden>目录暂时无法加载。可以刷新页面，或<a href="https://github.com/qiwei-ma/awesome-calligraphy-vibe-coding/blob/main/docs/projects.json">在 GitHub 查看作品清单</a>。</p>
+        <noscript><p class="load-error">请启用 JavaScript 使用搜索和筛选，或<a href="https://github.com/qiwei-ma/awesome-calligraphy-vibe-coding/blob/main/docs/projects.json">在 GitHub 查看作品清单</a>。</p></noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-inner">
+        <p>「玩法配图」是为目录制作的主题插图。小红书笔记内的试玩请在 App 打开。</p>
+        <a href="https://github.com/qiwei-ma/awesome-calligraphy-vibe-coding/blob/main/CONTRIBUTING.md">投稿与链接更正 <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+
+    <template id="project-template">
+      <article class="project-card">
+        <div class="card-art">
+          <img alt="" width="720" height="450" loading="lazy" decoding="async">
+          <span class="art-label"></span>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="category-label"></span>
+            <span class="app-label" hidden>笔记内试玩</span>
+          </div>
+          <h3 class="card-title"></h3>
+          <p class="card-author"></p>
+          <p class="card-description"></p>
+          <div class="card-links"></div>
+          <p class="image-credit" hidden></p>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>

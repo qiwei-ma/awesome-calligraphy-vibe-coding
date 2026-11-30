@@ -1,0 +1,230 @@
+{
+  "categories": [
+    {
+      "id": "game",
+      "label": "猜字与闯关",
+      "cover": "assets/covers/game.webp"
+    },
+    {
+      "id": "practice",
+      "label": "书写与创作",
+      "cover": "assets/covers/practice.webp"
+    },
+    {
+      "id": "sound",
+      "label": "笔迹与声音",
+      "cover": "assets/covers/sound.webp"
+    },
+    {
+      "id": "gallery",
+      "label": "读帖与展览",
+      "cover": "assets/covers/gallery.webp"
+    },
+    {
+      "id": "style",
+      "label": "书家与风格",
+      "cover": "assets/covers/style.webp"
+    }
+  ],
+  "projects": [
+    {
+      "id": "su-shis-undo",
+      "title": "苏轼的撤销键",
+      "author": "布丁采样🍮",
+      "category": "game",
+      "description": "在《寒食帖》里找补写和点去的字，还可以拼帖、走读、临写和听自己的笔迹。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0ae378000000002b006b95?xsec_token=ABfi1pNNL6_O43L6QlRuKfmdBa72dWhWPzVJTQhcj7Yeg=&xsec_source=pc_search&source=web_note_detail_r10"
+        },
+        {
+          "label": "源码",
+          "url": "https://github.com/qiwei-ma/calligraphy-vibe-coding/tree/main/%E8%8B%8F%E8%BD%BC%E7%9A%84%E6%92%A4%E9%94%80%E9%94%AE"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/su-shis-undo.webp",
+        "alt": "《寒食帖》原帖局部，三处墨迹上标着找字题的候选编号。",
+        "credit": "布丁采样🍮 · 《苏轼的撤销键》原帖配图"
+      }
+    },
+    {
+      "id": "playing-with-ink",
+      "title": "玩会儿墨",
+      "author": "cocomeragialla",
+      "category": "practice",
+      "description": "六个和书法有关的墨迹互动实验，适合从随手写画开始探索。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b094c5b000000001802a8da?xsec_token=ABHxzGmQ72yls-Balu9v_VvVHBm-wk4PHm0L1Gmo_ccXs=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ]
+    },
+    {
+      "id": "strokes-to-sound",
+      "title": "落笔成音",
+      "author": "Ai芝士-万能工具包",
+      "category": "sound",
+      "description": "笔画对应不同音色，写完把笔迹编成一段曲子并生成墨谱。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0c3620000000002a00c668?xsec_token=ABijDCSA1emjxjTKC0skq3D5s1hqE34mcYPIGUO_JohoI=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ]
+    },
+    {
+      "id": "flipbook-history",
+      "title": "能翻页的中国书法史",
+      "author": "贺也Haye",
+      "category": "gallery",
+      "description": "翻页浏览商周、魏晋、盛唐的书家和馆藏名作，还能收集鉴藏印。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b09995a000000002b01e453?xsec_token=ABHxzGmQ72yls-Balu9v_Vvaui8xlz8-CeOPJ8JkLQpc8=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ],
+      "inApp": true
+    },
+    {
+      "id": "brush-personality",
+      "title": "执笔见心·书法人格测字馆",
+      "author": "笨笨的十一",
+      "category": "style",
+      "description": "在屏幕宣纸上随手写一个字，根据运笔特征生成书家匹配和手卷。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b096ffa00000000250127d5?xsec_token=ABHxzGmQ72yls-Balu9v_VvazLXkjN5rUhxPkho5lcE6E=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ],
+      "inApp": true
+    },
+    {
+      "id": "where-characters-come-from",
+      "title": "字从哪里来",
+      "author": "Scarlett Claire",
+      "category": "game",
+      "description": "从同一个字的两张馆藏字迹猜书体，放大看差异，再写两遍回看运笔。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b095f1c000000002a02b8bb?xsec_token=ABHxzGmQ72yls-Balu9v_VvQeD8IMsUd4-P1LgypLK3HU=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ]
+    },
+    {
+      "id": "restore-a-calligraphy-scroll",
+      "title": "一笔修古帖",
+      "author": "阿序今天乖吗",
+      "category": "practice",
+      "description": "给名帖补上缺失的笔画，运笔的轻重和快慢会影响演奏的声音。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b08368b0000000018038ae1?xsec_token=AB7LPkhCxjppBj2KAafQgmgwpxzVcTnIRCDoEVocEccEE=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ],
+      "inApp": true
+    },
+    {
+      "id": "ink-score",
+      "title": "墨谱",
+      "author": "懒大王の脑洞工坊",
+      "category": "sound",
+      "description": "把名字或手写字变成可以试听的五声音阶曲子，也可以写「永」字听八笔的节奏。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0957f4000000002a01f04b?xsec_token=ABHxzGmQ72yls-Balu9v_VvXzVkRKV1G68g64yAshixGo=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ],
+      "inApp": true
+    },
+    {
+      "id": "from-brush-to-rubbing",
+      "title": "从书丹到拓片",
+      "author": "不亿样的AI笔记",
+      "category": "gallery",
+      "description": "以怀仁《集王羲之书圣教序》为例，展示从集字、刻碑到拓印的过程。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0ae2b5000000002a00c57b?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmaRGjBYd827DrBP7GGilL1U=&xsec_source=pc_share"
+        }
+      ]
+    },
+    {
+      "id": "which-calligrapher",
+      "title": "测测你是哪个书法家",
+      "author": "赛博格物",
+      "category": "style",
+      "description": "手写一个「永」字生成身份卡，还可以翻阅书家图鉴和《寒食帖》。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0bc594000000002903f0f1?source=webshare&xhsshare=pc_web&xsec_token=AB87_jGYwbByiNMuKht1VUjMT5XZLTKwAcPAKGA9zXD88=&xsec_source=pc_share"
+        }
+      ]
+    },
+    {
+      "id": "characters-from-antiquity",
+      "title": "字从古来",
+      "author": "最美的不是下雨天～",
+      "category": "game",
+      "description": "把同一个字的甲骨文、金文、小篆、今字连起来，过关后看字形变化和出处。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0818d8000000001802a803?xsec_token=AB7LPkhCxjppBj2KAafQgmg600ARov1S9EoOCEeJSKjWY=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ]
+    },
+    {
+      "id": "calligraphy-style-tool",
+      "title": "自定义书法风格工具",
+      "author": "Cody的产品日记",
+      "category": "practice",
+      "description": "以名家字形为起点调整形体、墨法和章法，可导出作品或用分享码交流风格。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0a42ff000000002a01f61d?source=webshare&xhsshare=pc_web&xsec_token=ABfi1pNNL6_O43L6QlRuKfmbyZyDahwRzKXvSb1sI421Y=&xsec_source=pc_share"
+        }
+      ]
+    },
+    {
+      "id": "walk-to-the-stele",
+      "title": "走到碑前",
+      "author": "布丁采样🍮",
+      "category": "gallery",
+      "description": "在第一视角碑帖展里走到石刻前，调节侧光，对照原石和拓片。",
+      "links": [
+        {
+          "label": "源码",
+          "url": "https://github.com/qiwei-ma/calligraphy-vibe-coding/tree/main/%E8%B5%B0%E5%88%B0%E7%A2%91%E5%89%8D"
+        },
+        {
+          "label": "本地预览说明",
+          "url": "https://github.com/qiwei-ma/calligraphy-vibe-coding#%E6%9C%AC%E5%9C%B0%E9%A2%84%E8%A7%88"
+        }
+      ]
+    },
+    {
+      "id": "four-seasons-golden-hook",
+      "title": "四季·金钩书帖",
+      "author": "云岭之上",
+      "category": "game",
+      "description": "用金钩替古代写信人办一件小事，完成后拆信看对应书帖。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b08ee660000000026012ba0?xsec_token=AB7LPkhCxjppBj2KAafQgmg5AmlXyEXTHh4VSvcC78Z-s=&xsec_source=pc_search&source=web_note_detail_r10"
+        }
+      ]
+    }
+  ]
+}
