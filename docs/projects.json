@@ -326,6 +326,225 @@
         "credit": "AI测试老陈 · 小红书原帖配图",
         "creditUrl": "https://www.rednote.com/discovery/item/6b0e668b0000000020005901?xsec_token=AB-iT6EaW2Xn-rmehbfD7rE7QgKziR3CVbNa3vXGxifGQ=&xsec_source=pc_search&source=web_explore_feed"
       }
+    },
+    {
+      "id": "ten-calligraphy-masters",
+      "title": "墨林十杰：书法十大名家",
+      "author": "柯浩然",
+      "category": "game",
+      "description": "把十位书家的轶事做成小游戏。在芭蕉叶上写狂草、在沙盘上练锥画沙，过关后收集名家印章和藏书票。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0993fc000000002602545f?source=webshare&xhsshare=pc_web&xsec_token=AB24afPfj0PnA3bzfCG-N7lyI0bbkwL1l-JRRDxym_wAQ=&xsec_source=pc_share"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/ten-calligraphy-masters.jpg",
+        "alt": "原帖海报，水墨山水和白鹅旁是一部显示《墨林十杰》界面的手机。",
+        "credit": "柯浩然 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0993fc000000002602545f?source=webshare&xhsshare=pc_web&xsec_token=AB24afPfj0PnA3bzfCG-N7lyI0bbkwL1l-JRRDxym_wAQ=&xsec_source=pc_share"
+      }
+    },
+    {
+      "id": "monster-street-calligraphy-shop",
+      "title": "妖怪街的书法铺",
+      "author": "赛博曲奇🍪",
+      "category": "game",
+      "description": "开发中的 3D 探索经营游戏。扮演书法铺店主，写字帮小妖解决难题。原帖展示了五种实机画风。",
+      "links": [
+        {
+          "label": "小红书 Demo",
+          "url": "https://www.rednote.com/discovery/item/6b09a20e000000002b01fc7d?xsec_token=ABHxzGmQ72yls-Balu9v_VvbZRR4FYflYrTTFjK_5D6OY=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/monster-street-calligraphy-shop.jpg",
+        "alt": "《妖怪街的书法铺》原帖海报展示五种游戏内的书法铺渲染效果。",
+        "credit": "赛博曲奇🍪 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b09a20e000000002b01fc7d?xsec_token=ABHxzGmQ72yls-Balu9v_VvbZRR4FYflYrTTFjK_5D6OY=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "calligraphy-mbti",
+      "title": "写书法测MBTI",
+      "author": "月轩同学（AI 版）",
+      "category": "style",
+      "description": "在屏幕上写字，看自己匹配哪位古人。体验中会介绍书体，按压力度会影响笔画粗细。",
+      "inApp": true,
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0a4649000000002b003065?xsec_token=ABfi1pNNL6_O43L6QlRuKfmemKNqY3bdsWLAh969CW4Kk=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-mbti.jpg",
+        "alt": "原帖展示 ENTJ 的测试结果卡片，匹配的人物是曹操。",
+        "credit": "月轩同学（AI 版） · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0a4649000000002b003065?xsec_token=ABfi1pNNL6_O43L6QlRuKfmemKNqY3bdsWLAh969CW4Kk=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "the-sound-of-ink",
+      "title": "听墨",
+      "author": "猫眼隼-VisualLab",
+      "category": "sound",
+      "description": "把落笔的轻重、快慢和墨色变为音量、节奏和音色。写完可以生成一张带声波的墨迹海报。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0979500000000026011418?xsec_token=ABHxzGmQ72yls-Balu9v_VvQaP4_ZKI0Azi0zAEVMIA-E=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/the-sound-of-ink.jpg",
+        "alt": "《听墨》原帖黑底封面，白色墨圈上方写着 THE SOUND OF INK。",
+        "credit": "猫眼隼-VisualLab · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0979500000000026011418?xsec_token=ABHxzGmQ72yls-Balu9v_VvQaP4_ZKI0Azi0zAEVMIA-E=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "character-stacking",
+      "title": "汉字叠叠乐",
+      "author": "AIGC白野",
+      "category": "game",
+      "description": "旋转和摆放毛笔笔画，搭成汉字并让它站稳。共有 20 关，后面还会遇到窄底座和斜坡。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0d3abc000000001803849c?xsec_token=ABC0LQmQWLu6gjiAdF2LukBlxv9FpdT2k2pswUwDjZ-yI=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/character-stacking.jpg",
+        "alt": "《汉字叠叠乐》原帖封面，多个毛笔笔画叠在一起，右侧有红色问号。",
+        "credit": "AIGC白野 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0d3abc000000001803849c?xsec_token=ABC0LQmQWLu6gjiAdF2LukBlxv9FpdT2k2pswUwDjZ-yI=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "glyph-walk-light-exhibition",
+      "title": "字游空间",
+      "author": "Louis ｜一个人做APP",
+      "category": "gallery",
+      "description": "选择人物后进入 3D 书法光影展，观看不同书体的展品和石刻，还可探索电子屏幕、光影装置和雕塑。",
+      "inApp": true,
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b097e2a000000002b03e6c3?xsec_token=ABHxzGmQ72yls-Balu9v_VvVgRYKm8Y_7g0HciooH9WzU=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/glyph-walk-light-exhibition.jpg",
+        "alt": "书法光影艺术展的原帖界面，可选择人物背影并点击进入展厅。",
+        "credit": "Louis ｜一个人做APP · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b097e2a000000002b03e6c3?xsec_token=ABHxzGmQ72yls-Balu9v_VvVgRYKm8Y_7g0HciooH9WzU=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "yan-stele-restorer",
+      "title": "我是颜碑修复师",
+      "author": "瑞秋",
+      "category": "game",
+      "description": "从颜真卿四件碑帖中辨认同一个字，把单字拖回对应碑帖。通关后可以对照字形并浏览碑帖时间轴。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6ae54eb5000000000f024e66?xsec_token=ABtGXYOnagoJUdz6QUptzF3XUCHO5p2nz5loS_nvb-Kjw=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/yan-stele-restorer.jpg",
+        "alt": "《我是颜碑修复师》的原帖实机首页，展示两幅碑帖和「开始修复」按钮。",
+        "credit": "瑞秋 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6ae54eb5000000000f024e66?xsec_token=ABtGXYOnagoJUdz6QUptzF3XUCHO5p2nz5loS_nvb-Kjw=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "calligraphy-composition-editor",
+      "title": "书法章法小工具",
+      "author": "Berry",
+      "category": "practice",
+      "description": "导入书法图片，将每列文字沿中轴、边线或自画轴线重新排列，也可拆分单列来试不同章法。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6acdbefe00000000150171fb?xsec_token=ABy32wBYITExBOU0BrPnbgOlna24WXfauAvjNHcJFQPKw=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-composition-editor.jpg",
+        "alt": "原帖展示一幅可以调整各列章法布局的竖排书法字样。",
+        "credit": "Berry · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6acdbefe00000000150171fb?xsec_token=ABy32wBYITExBOU0BrPnbgOlna24WXfauAvjNHcJFQPKw=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "calligraphy-grid-chen",
+      "title": "书法打格计算器",
+      "author": "陈志亨",
+      "category": "practice",
+      "description": "按文字内容或格子尺寸计算行列与边距，实时预览正文和落款，还能保存打印用的排版图。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6a745ab1000000003302c02c?xsec_token=ABeVLvMEkaUkyxp_vRRzln_DWjhGyx3HTjd0tJB_Hu464=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-grid-chen.jpg",
+        "alt": "原帖封面展示书法打格计算器的输入界面和带文字的格子预览。",
+        "credit": "陈志亨 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6a745ab1000000003302c02c?xsec_token=ABeVLvMEkaUkyxp_vRRzln_DWjhGyx3HTjd0tJB_Hu464=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "calligraphy-grid-vicky",
+      "title": "书法打格计算器",
+      "author": "Vicky向前进",
+      "category": "practice",
+      "description": "输入宣纸尺寸、书写文字和边款宽度，自动计算折纸和打格方案，预览后可以保存格子图。",
+      "inApp": true,
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6aadfb1b000000002601771e?xsec_token=ABop8bWWlQR_F-5hwYJYzaDW67XPK94Pud-jEorkgB8E8=&xsec_source=pc_search"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-grid-vicky.jpg",
+        "alt": "原帖展示打格参数输入界面、格数建议和可保存的方格预览。",
+        "credit": "Vicky向前进 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6aadfb1b000000002601771e?xsec_token=ABop8bWWlQR_F-5hwYJYzaDW67XPK94Pud-jEorkgB8E8=&xsec_source=pc_search"
+      }
+    },
+    {
+      "id": "ink-levels",
+      "title": "墨关",
+      "author": "小张AI工坊",
+      "category": "game",
+      "description": "一关写一个汉字，跟着提示写对字形就能过关。原帖展示了逐字闯关的玩法。",
+      "links": [
+        {
+          "label": "小红书演示",
+          "url": "https://www.rednote.com/discovery/item/6b0813e7000000002a03aa6f?xsec_token=AB7LPkhCxjppBj2KAafQgmg7omWNClgijKfcQrmGKjUq0=&xsec_source=pc_search"
+        }
+      ]
+    },
+    {
+      "id": "immersive-brush-auction",
+      "title": "沉浸式体验书法",
+      "author": "毛毛",
+      "category": "practice",
+      "description": "从选纸、倒墨和蘸墨开始，临帖或自由写字。完成后可以把作品装裱，再送上模拟拍卖会。",
+      "links": [
+        {
+          "label": "小红书演示",
+          "url": "https://www.rednote.com/discovery/item/6b08193e000000002b004ea5?xsec_token=AB7LPkhCxjppBj2KAafQgmg9rPvRdPk7e-pL1qz10Iq44=&xsec_source=pc_search"
+        }
+      ]
     }
   ]
 }
