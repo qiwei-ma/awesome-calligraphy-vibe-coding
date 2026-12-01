@@ -266,6 +266,10 @@
       "description": "在第一视角碑帖展里走到石刻前，调节侧光，对照原石和拓片。",
       "links": [
         {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0e68f2000000002c0141e4?xsec_token=AB-iT6EaW2Xn-rmehbfD7rE99yjLY7KYBWp0yGa2PIEiY=&xsec_source=pc_search&source=web_explore_feed"
+        },
+        {
           "label": "源码",
           "url": "https://github.com/qiwei-ma/calligraphy-vibe-coding/tree/main/%E8%B5%B0%E5%88%B0%E7%A2%91%E5%89%8D"
         },
@@ -302,6 +306,25 @@
         "alt": "《四季·金钩书帖》原帖游戏截图，钩起的金鱼跃出水面。",
         "credit": "云岭之上 · 小红书原帖配图",
         "creditUrl": "https://www.rednote.com/discovery/item/6b08ee660000000026012ba0?xsec_token=AB7LPkhCxjppBj2KAafQgmg5AmlXyEXTHh4VSvcC78Z-s=&xsec_source=pc_search&source=web_note_detail_r10"
+      }
+    },
+    {
+      "id": "save-this-character",
+      "title": "救救这个字",
+      "author": "AI测试老陈",
+      "category": "game",
+      "description": "挪动笔画或偏旁，调整字的结构。24 关从单字开始，最后拼成一幅「山高水长」。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b0e668b0000000020005901?xsec_token=AB-iT6EaW2Xn-rmehbfD7rE7QgKziR3CVbNa3vXGxifGQ=&xsec_source=pc_search&source=web_explore_feed"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/save-this-character.jpg",
+        "alt": "《救救这个字》原帖封面，米字格里写着「三」，红点标出可以调整的中间一横。",
+        "credit": "AI测试老陈 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0e668b0000000020005901?xsec_token=AB-iT6EaW2Xn-rmehbfD7rE7QgKziR3CVbNa3vXGxifGQ=&xsec_source=pc_search&source=web_explore_feed"
       }
     }
   ]
