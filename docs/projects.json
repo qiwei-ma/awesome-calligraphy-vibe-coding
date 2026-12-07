@@ -545,6 +545,44 @@
           "url": "https://www.rednote.com/discovery/item/6b08193e000000002b004ea5?xsec_token=AB7LPkhCxjppBj2KAafQgmg9rPvRdPk7e-pL1qz10Iq44=&xsec_source=pc_search"
         }
       ]
+    },
+    {
+      "id": "finger-calligraphy-lanting",
+      "title": "以指为笔",
+      "author": "坤子W",
+      "category": "practice",
+      "description": "用手指逐字临摹《兰亭序》。范字取自神龙本，写好后可以装裱并分享。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b11304e000000000902f0e6?xsec_token=ABXXZeK_uuUucILJtxJY8MNZHNSaiHwGodJQt5mcO4SfU=&xsec_source="
+        }
+      ],
+      "image": {
+        "src": "assets/projects/finger-calligraphy-lanting.jpg",
+        "alt": "《以指为笔》原帖截图，显示《兰亭序》的「永」字范字和临摹区。",
+        "credit": "坤子W · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b11304e000000000902f0e6?xsec_token=ABXXZeK_uuUucILJtxJY8MNZHNSaiHwGodJQt5mcO4SfU=&xsec_source="
+      }
+    },
+    {
+      "id": "sharp-tongued-calligraphy-review",
+      "title": "毒舌鉴定",
+      "author": "小沐沐啊",
+      "category": "practice",
+      "description": "照着范字临写或自由写字，请游戏里的「先生」点评和估价，再把写好的字放进收藏柜。",
+      "links": [
+        {
+          "label": "小红书演示",
+          "url": "https://www.rednote.com/discovery/item/6b1289410000000006027b07?xsec_token=ABNVIMy8pezjBOECQ4ifGGsEvZKsGVHdyYId3lP14yMLY=&xsec_source="
+        }
+      ],
+      "image": {
+        "src": "assets/projects/sharp-tongued-calligraphy-review.jpg",
+        "alt": "《毒舌鉴定》原帖视频画面，展示正在临写的「永」字和「请先生鉴定」按钮。",
+        "credit": "小沐沐啊 · 小红书原帖视频截帧",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b1289410000000006027b07?xsec_token=ABNVIMy8pezjBOECQ4ifGGsEvZKsGVHdyYId3lP14yMLY=&xsec_source="
+      }
     }
   ]
 }
