@@ -583,6 +583,25 @@
         "credit": "小沐沐啊 · 小红书原帖视频截帧",
         "creditUrl": "https://www.rednote.com/discovery/item/6b1289410000000006027b07?xsec_token=ABNVIMy8pezjBOECQ4ifGGsEvZKsGVHdyYId3lP14yMLY=&xsec_source="
       }
+    },
+    {
+      "id": "calligraphy-is-music",
+      "title": "书法即是音乐",
+      "author": "REDSAI",
+      "category": "sound",
+      "description": "在屏幕上写字，笔顺、速度和停顿会实时变成旋律。可在小红书 App 搜索同名小工具试玩。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b1bbec60000000028013592?xsec_token=ABzgwUMFO7FQRY4ZJpZlkoFM9hf4OLIzXwfefAQhl0mP8=&xsec_source=pc_search&source=web_explore_feed"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/calligraphy-is-music.webp",
+        "alt": "《书法即是音乐》原帖封面，宣纸上的手写标题旁有金色音符和毛笔。",
+        "credit": "REDSAI · 小红书原帖封面",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b1bbec60000000028013592?xsec_token=ABzgwUMFO7FQRY4ZJpZlkoFM9hf4OLIzXwfefAQhl0mP8=&xsec_source=pc_search&source=web_explore_feed"
+      }
     }
   ]
 }

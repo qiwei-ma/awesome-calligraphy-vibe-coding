@@ -48,6 +48,7 @@
 | <img src="docs/assets/projects/strokes-to-sound.webp" alt="《落笔成音》原帖封面，上半部是执笔写字的插画，下半部展示作品界面。" width="104"> | **落笔成音**<br>Ai芝士-万能工具包 | 笔画对应不同音色，写完把笔迹编成一段曲子并生成墨谱。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b0c3620000000002a00c668?xsec_token=ABijDCSA1emjxjTKC0skq3D5s1hqE34mcYPIGUO_JohoI=&xsec_source=pc_search&source=web_note_detail_r10>) |
 | <img src="docs/assets/projects/ink-score.webp" alt="《墨谱》原帖封面，展示宣纸风格的书写与听音入口。" width="104"> | **墨谱**<br>懒大王の脑洞工坊 | 把名字或手写字变成可以试听的五声音阶曲子，也可以写「永」字听八笔的节奏。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0957f4000000002a01f04b?xsec_token=ABHxzGmQ72yls-Balu9v_VvXzVkRKV1G68g64yAshixGo=&xsec_source=pc_search&source=web_note_detail_r10>) |
 | <img src="docs/assets/projects/the-sound-of-ink.jpg" alt="《听墨》原帖黑底封面，白色墨圈上方写着 THE SOUND OF INK。" width="104"> | **听墨**<br>猫眼隼-VisualLab | 把落笔的轻重、快慢和墨色变为音量、节奏和音色。写完可以生成一张带声波的墨迹海报。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b0979500000000026011418?xsec_token=ABHxzGmQ72yls-Balu9v_VvQaP4_ZKI0Azi0zAEVMIA-E=&xsec_source=pc_search>) |
+| <img src="docs/assets/projects/calligraphy-is-music.webp" alt="《书法即是音乐》原帖封面，宣纸上的手写标题旁有金色音符和毛笔。" width="104"> | **书法即是音乐**<br>REDSAI | 在屏幕上写字，笔顺、速度和停顿会实时变成旋律。可在小红书 App 搜索同名小工具试玩。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b1bbec60000000028013592?xsec_token=ABzgwUMFO7FQRY4ZJpZlkoFM9hf4OLIzXwfefAQhl0mP8=&xsec_source=pc_search&source=web_explore_feed>) |
 
 ### 读帖与展览
 
