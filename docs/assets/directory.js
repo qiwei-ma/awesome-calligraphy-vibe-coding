@@ -42,7 +42,15 @@ function setImage(entry, picture) {
   }, { once: true });
   image.src = picture.src;
   if (!picture.credit) return;
-  credit.append("图源 · ", createExternalLink(picture.creditUrl, picture.credit));
+  const source = createExternalLink(picture.creditUrl, picture.credit);
+  if (!picture.license && source.nodeName === "A") {
+    source.textContent = "图源";
+    source.title = picture.credit;
+    source.setAttribute("aria-label", "图源 · " + picture.credit);
+  } else {
+    credit.append("图源 · ");
+  }
+  credit.append(source);
   if (picture.license) {
     credit.append(" · ", createExternalLink(picture.license.url, picture.license.label));
   }
