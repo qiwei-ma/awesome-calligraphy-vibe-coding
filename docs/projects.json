@@ -602,6 +602,29 @@
           "url": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       }
+    },
+    {
+      "id": "astra-ink-study",
+      "title": "GPT-6.3 Astra 分析我的临帖",
+      "author": "布丁采样🍮",
+      "category": "practice",
+      "description": "选一个字，把黄庭坚《松风阁诗》原帖和临作并排看，再拖动滑块叠看，比较笔画的长短和位置。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://www.rednote.com/discovery/item/6b1fbf6800000000290130cd?xsec_token=ABe_LDOzg8-l3e6b8Eyt-7F0rK4yCNJNVFo5o48s4epEY=&xsec_source=pc_user"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/astra-ink-study.jpg",
+        "alt": "临帖分析界面并排展示「侯」字的原帖与临作，朱墨叠图标出长撇和右部的位置差异。",
+        "credit": "台北故宫博物院藏《松风阁诗》局部，布丁采样🍮 叠色标注",
+        "creditUrl": "https://digitalarchive.npm.gov.tw/Collection/Detail/43?dep=P",
+        "license": {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
     }
   ]
 }

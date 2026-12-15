@@ -40,6 +40,7 @@
 | — | **沉浸式体验书法**<br>毛毛 | 从选纸、倒墨和蘸墨开始，临帖或自由写字。完成后可以把作品装裱，再送上模拟拍卖会。 | [小红书演示](<https://www.rednote.com/discovery/item/6b08193e000000002b004ea5?xsec_token=AB7LPkhCxjppBj2KAafQgmg9rPvRdPk7e-pL1qz10Iq44=&xsec_source=pc_search>) |
 | <img src="docs/assets/projects/finger-calligraphy-lanting.jpg" alt="《以指为笔》原帖截图，显示《兰亭序》的「永」字范字和临摹区。" width="104"> | **以指为笔**<br>坤子W | 用手指逐字临摹《兰亭序》。范字取自神龙本，写好后可以装裱并分享。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b11304e000000000902f0e6?xsec_token=ABXXZeK_uuUucILJtxJY8MNZHNSaiHwGodJQt5mcO4SfU=&xsec_source=>) |
 | <img src="docs/assets/projects/sharp-tongued-calligraphy-review.jpg" alt="《毒舌鉴定》原帖视频画面，展示正在临写的「永」字和「请先生鉴定」按钮。" width="104"> | **毒舌鉴定**<br>小沐沐啊 | 照着范字临写或自由写字，请游戏里的「先生」点评和估价，再把写好的字放进收藏柜。 | [小红书演示](<https://www.rednote.com/discovery/item/6b1289410000000006027b07?xsec_token=ABNVIMy8pezjBOECQ4ifGGsEvZKsGVHdyYId3lP14yMLY=&xsec_source=>) |
+| <img src="docs/assets/projects/astra-ink-study.jpg" alt="临帖分析界面并排展示「侯」字的原帖与临作，朱墨叠图标出长撇和右部的位置差异。" width="104"><br>[台北故宫博物院藏《松风阁诗》局部，布丁采样🍮 叠色标注](<https://digitalarchive.npm.gov.tw/Collection/Detail/43?dep=P>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>) | **GPT-6.3 Astra 分析我的临帖**<br>布丁采样🍮 | 选一个字，把黄庭坚《松风阁诗》原帖和临作并排看，再拖动滑块叠看，比较笔画的长短和位置。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b1fbf6800000000290130cd?xsec_token=ABe_LDOzg8-l3e6b8Eyt-7F0rK4yCNJNVFo5o48s4epEY=&xsec_source=pc_user>) |
 
 ### 笔迹与声音
 
