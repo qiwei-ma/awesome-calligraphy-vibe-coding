@@ -1002,6 +1002,65 @@
         "credit": "AAA手搓天才朵师傅 · 小红书原帖配图",
         "creditUrl": "https://www.rednote.com/discovery/item/6b1a96080000000025038011?xsec_token=ABAr3s2o_K4_til421kOz939aqOx7Z-uCBdJq6y3YnIFw=&xsec_source=pc_user"
       }
+    },
+    {
+      "id": "ink-reveal-quiz",
+      "title": "墨字闯关",
+      "author": "小工具创新院",
+      "category": "game",
+      "description": "擦开墨迹，凭露出的几笔猜字。擦得越少，猜对得分越高。每局 60 秒，连对五题还能加时。",
+      "links": [
+        {
+          "label": "原帖内试玩",
+          "url": "https://www.rednote.com/discovery/item/6b0a4e5a000000002b03ffeb?xsec_token=ABfi1pNNL6_O43L6QlRuKfmYFLQJv7EiTxzLTEmDWe6Z8=&xsec_source="
+        }
+      ],
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/ink-reveal-quiz.webp",
+        "alt": "手指擦开墨迹，露出一部分笔画，四周摆着「木」「本」「未」「末」四张字牌。",
+        "credit": "小工具创新院 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0a4e5a000000002b03ffeb?xsec_token=ABfi1pNNL6_O43L6QlRuKfmYFLQJv7EiTxzLTEmDWe6Z8=&xsec_source="
+      }
+    },
+    {
+      "id": "character-melody",
+      "title": "一字成曲",
+      "author": "51ALLAI",
+      "category": "sound",
+      "description": "在米字格里写一个字，点「播放笔迹」听落笔的节奏。笔画位置越高，音调越高，还能换音色、下载 WAV 音频。",
+      "links": [
+        {
+          "label": "小红书演示",
+          "url": "https://www.rednote.com/discovery/item/6b0825a6000000002501f53c?xsec_token=AB7LPkhCxjppBj2KAafQgmgwv-20l7eRWx5SM3nJdPCKw=&xsec_source="
+        }
+      ],
+      "image": {
+        "src": "assets/projects/character-melody.webp",
+        "alt": "《一字成曲》视频封面，米字格上方有「撤一笔」和「清空」按钮。",
+        "credit": "51ALLAI · 小红书原帖视频封面",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0825a6000000002501f53c?xsec_token=AB7LPkhCxjppBj2KAafQgmgwv-20l7eRWx5SM3nJdPCKw=&xsec_source="
+      }
+    },
+    {
+      "id": "character-battle",
+      "title": "字阵无双",
+      "author": "小工具创新院",
+      "category": "game",
+      "description": "操控武将的名字，迎战由「兵」「骑」「盾」组成的字潮。转动转盘凑齐三个相同的字，搭配六个字诀闯过十二幕。",
+      "links": [
+        {
+          "label": "原帖内试玩",
+          "url": "https://www.rednote.com/discovery/item/6b0a4f2100000000160187c4?xsec_token=ABfi1pNNL6_O43L6QlRuKfmd4UyPP8Trcorep_6mWbRMo=&xsec_source="
+        }
+      ],
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/character-battle.webp",
+        "alt": "《字阵无双》封面，金色的「李世民」被「兵」「骑」「盾」包围，下方排着三个「风」字。",
+        "credit": "小工具创新院 · 小红书原帖配图",
+        "creditUrl": "https://www.rednote.com/discovery/item/6b0a4f2100000000160187c4?xsec_token=ABfi1pNNL6_O43L6QlRuKfmd4UyPP8Trcorep_6mWbRMo=&xsec_source="
+      }
     }
   ]
 }

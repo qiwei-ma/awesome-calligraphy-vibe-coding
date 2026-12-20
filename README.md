@@ -33,6 +33,8 @@
 | <img src="docs/assets/projects/calligraphy-auction.webp" alt="手写「福」字旁标着金币出价，右侧有拍卖槌。" width="104"> | **这字值几个钱**<br>向晚揽清风 | 按题签写字，送去拍卖，看看哪位买家愿意出高价。喜欢的作品也可以自己装裱，挂进书斋。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a5aee000000002303f278?xsec_token=ABfi1pNNL6_O43L6QlRuKfmbP-qWYbLW2jieHddBTMKfI=&xsec_source=>) |
 | <img src="docs/assets/projects/no-regrets-in-ink.webp" alt="《落笔无悔》首页以「永」字为例，下方列出每日一字和十二字闯关等入口。" width="104"> | **落笔无悔**<br>半颗螺丝 | 在十二个字里逐关练习运笔。慢了墨会洇开，快了会露出飞白，掌握节奏就能连续拿到「完美落笔」。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0d7495000000001603fc4f?xsec_token=ABC0LQmQWLu6gjiAdF2LukBizwy6mATirQVL65CiYw05U=&xsec_source=>) |
 | <img src="docs/assets/projects/one-stroke-biang.webp" alt="卷轴上展示笔画繁多的「𰻞」字和得分挑战。" width="104"> | **一笔写𰻞**<br>惊局工作室 | 挑战一笔写完复杂的「𰻞」（biáng）字，写完看得分，再和其他玩家比一比。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0d4113000000001c031767?xsec_token=ABC0LQmQWLu6gjiAdF2LukBvGfC4qUlCpIzO2obHj0o4E=&xsec_source=>) |
+| <img src="docs/assets/projects/ink-reveal-quiz.webp" alt="手指擦开墨迹，露出一部分笔画，四周摆着「木」「本」「未」「末」四张字牌。" width="104"> | **墨字闯关**<br>小工具创新院 | 擦开墨迹，凭露出的几笔猜字。擦得越少，猜对得分越高。每局 60 秒，连对五题还能加时。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a4e5a000000002b03ffeb?xsec_token=ABfi1pNNL6_O43L6QlRuKfmYFLQJv7EiTxzLTEmDWe6Z8=&xsec_source=>) |
+| <img src="docs/assets/projects/character-battle.webp" alt="《字阵无双》封面，金色的「李世民」被「兵」「骑」「盾」包围，下方排着三个「风」字。" width="104"> | **字阵无双**<br>小工具创新院 | 操控武将的名字，迎战由「兵」「骑」「盾」组成的字潮。转动转盘凑齐三个相同的字，搭配六个字诀闯过十二幕。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a4f2100000000160187c4?xsec_token=ABfi1pNNL6_O43L6QlRuKfmd4UyPP8Trcorep_6mWbRMo=&xsec_source=>) |
 
 ### 书写与创作
 
@@ -66,6 +68,7 @@
 | <img src="docs/assets/projects/the-sound-of-ink.jpg" alt="《听墨》原帖黑底封面，白色墨圈上方写着 THE SOUND OF INK。" width="104"> | **听墨**<br>猫眼隼-VisualLab | 把落笔的轻重、快慢和墨色变为音量、节奏和音色。写完可以生成一张带声波的墨迹海报。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b0979500000000026011418?xsec_token=ABHxzGmQ72yls-Balu9v_VvQaP4_ZKI0Azi0zAEVMIA-E=&xsec_source=pc_search>) |
 | <img src="docs/assets/projects/calligraphy-is-music.webp" alt="《书法即是音乐》原帖封面，宣纸上的手写标题旁有金色音符和毛笔。" width="104"> | **书法即是音乐**<br>REDSAI | 在屏幕上写字，笔顺、速度和停顿会实时变成旋律。可在小红书 App 搜索同名小工具试玩。 | [小红书原帖](<https://www.rednote.com/discovery/item/6b1bbec60000000028013592?xsec_token=ABzgwUMFO7FQRY4ZJpZlkoFM9hf4OLIzXwfefAQhl0mP8=&xsec_source=pc_search&source=web_explore_feed>) |
 | <img src="docs/assets/projects/listen-to-ink-poetry.webp" alt="《静夜思》以小篆分四列排在浅色纸面上。" width="104"> | **听墨**<br>润物生花 | 照着字帖写一首诗，每一笔都会奏出一个音。点「落款」，墨迹先化成水墨画，再变成小篆。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0d5be4000000002a01af22?xsec_token=AB7v8qRTvc0mDY2nA4HOLCvV1jxUuhH2Owv0DRqQ7UE0U=&xsec_source=pc_user>) |
+| <img src="docs/assets/projects/character-melody.webp" alt="《一字成曲》视频封面，米字格上方有「撤一笔」和「清空」按钮。" width="104"> | **一字成曲**<br>51ALLAI | 在米字格里写一个字，点「播放笔迹」听落笔的节奏。笔画位置越高，音调越高，还能换音色、下载 WAV 音频。 | [小红书演示](<https://www.rednote.com/discovery/item/6b0825a6000000002501f53c?xsec_token=AB7LPkhCxjppBj2KAafQgmgwv-20l7eRWx5SM3nJdPCKw=&xsec_source=>) |
 
 ### 读帖与展览
 
