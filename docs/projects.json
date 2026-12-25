@@ -1073,7 +1073,13 @@
           "label": "生成练习纸",
           "url": "https://paper.arjo.us.ci/zh/calligraphy-guidelines"
         }
-      ]
+      ],
+      "image": {
+        "src": "assets/projects/nib-and-rule-guidelines.jpg",
+        "alt": "Nib & Rule 西文书法辅助线设置界面，右侧预览字身高 4 毫米、倾角 55° 的练习纸。",
+        "credit": "ayoporridge · Nib & Rule 网站截图",
+        "creditUrl": "https://paper.arjo.us.ci/zh/calligraphy-guidelines"
+      }
     }
   ]
 }

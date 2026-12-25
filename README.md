@@ -58,6 +58,7 @@
 | <img src="docs/assets/projects/ink-comes-alive.webp" alt="纸上写着「墨生万象」四个大字，右下角有朱印。" width="104"> | **墨生万象**<br>Drewniverse | 在二十个字里选一个，换用楷书、行书或隶书描写，也可以关掉范字自由写。盖章后看墨迹动起来。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a4045000000001802e8eb?xsec_token=ABKsgDgjSD1pPEQ2stnI7U5MFEyLdqtWNCYwEMlvz8Rug=&xsec_source=pc_user>) |
 | <img src="docs/assets/projects/one-character-one-world.webp" alt="青绿色水墨纹理上竖写着「一字一世界」。" width="104"> | **一字一世界**<br>有点意思 | 在屏幕上写下一个汉字，看笔迹流动、重组，逐渐长成山水或花木。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b153b70000000001600ace5?xsec_token=AB5RyBx3PEqGleehMbNLVWwMMZ0NHGM20lnlW3Sf9dB9c=&xsec_source=>) |
 | <img src="docs/assets/projects/compose-calligraphy.webp" alt="集字工具展示竖排书法作品，正文两侧有落款和印章。" width="104"> | **书法集字**<br>路小飞Ai编程实践 | 输入文字，选好字体和纸张，调整章法、落款和印章，保存为一幅书法作品。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b14c1d7000000002a0040af?xsec_token=ABfw2aoTHyYOg9ggJd2pR-BJ7Y1oOzaoHw_0hOtK3Zqps=&xsec_source=pc_user>) |
+| <img src="docs/assets/projects/nib-and-rule-guidelines.jpg" alt="Nib & Rule 西文书法辅助线设置界面，右侧预览字身高 4 毫米、倾角 55° 的练习纸。" width="104"> | **Nib & Rule 西文书法辅助线**<br>ayoporridge | 设置字身高度和斜线角度，下载带基线、字身线和斜线的西文书法练习纸 PDF。 | [生成练习纸](<https://paper.arjo.us.ci/zh/calligraphy-guidelines>) |
 
 ### 笔迹与声音
 
