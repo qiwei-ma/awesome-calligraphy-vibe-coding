@@ -1080,6 +1080,104 @@
         "credit": "ayoporridge · Nib & Rule 网站截图",
         "creditUrl": "https://paper.arjo.us.ci/zh/calligraphy-guidelines"
       }
+    },
+    {
+      "id": "one-stroke-challenge",
+      "title": "一笔书",
+      "author": "黄姐向前冲",
+      "category": "game",
+      "description": "在米字格里一笔写完范字，看得分，再挑战下一关。",
+      "links": [
+        {
+          "label": "原帖内试玩",
+          "url": "https://xhslink.com/o/3uxiJ0WPhkb"
+        }
+      ],
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/one-stroke-challenge.jpg",
+        "alt": "米字格里是浅灰色的「山」字，黑色笔迹中有一条红线，标出一笔写完的路径。",
+        "credit": "黄姐向前冲 · 小红书原帖视频截图",
+        "creditUrl": "https://xhslink.com/o/3uxiJ0WPhkb"
+      }
+    },
+    {
+      "id": "hundred-ways-of-love",
+      "title": "愛字帖",
+      "author": "老皮PikaFun",
+      "category": "game",
+      "description": "从历代碑帖里的一百个「愛」字中，每次抽五个猜书体。答完可以查书家和出处，长按盖印收藏。",
+      "links": [
+        {
+          "label": "原帖内试玩",
+          "url": "https://xhslink.com/o/FOkmewTBJm"
+        }
+      ],
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/hundred-ways-of-love.jpg",
+        "alt": "卷轴上是东晋王羲之传本的「愛」字，右下方有一枚写着「啟」的红色印章。",
+        "credit": "老皮PikaFun · 小红书原帖视频截图",
+        "creditUrl": "https://xhslink.com/o/FOkmewTBJm"
+      }
+    },
+    {
+      "id": "diemo-calligraphy",
+      "title": "叠墨书法",
+      "author": "明川",
+      "category": "practice",
+      "description": "把临字和范字叠在一起，拖动滑块对比笔画，也可以并排看自己前后几次的临写。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://xhslink.com/o/9AT4MVIrP3N"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/diemo-calligraphy.jpg",
+        "alt": "《叠墨书法》把第 1 遍和第 14 遍临写的「西」字并排展示。",
+        "credit": "明川 · 小红书原帖视频截图",
+        "creditUrl": "https://xhslink.com/o/9AT4MVIrP3N"
+      }
+    },
+    {
+      "id": "retro-handwriting",
+      "title": "复古手写字体工具",
+      "author": "设计师毫克",
+      "category": "practice",
+      "description": "在画布上写一个字，调节颗粒大小和疏密，让笔画带上复古的印刷质感。",
+      "links": [
+        {
+          "label": "小红书原帖",
+          "url": "https://xhslink.com/o/4NV9dxHCHpq"
+        }
+      ],
+      "image": {
+        "src": "assets/projects/retro-handwriting.jpg",
+        "alt": "画布上用颗粒状的笔画写出「冬」字，左侧是调节笔触的面板。",
+        "credit": "设计师毫克 · 小红书原帖视频封面",
+        "creditUrl": "https://xhslink.com/o/4NV9dxHCHpq"
+      }
+    },
+    {
+      "id": "poetry-in-ink",
+      "title": "落笔成诗",
+      "author": "小月的AI实验室",
+      "category": "practice",
+      "description": "选一种笔触描写汉字，再到墨池里捞一句诗，盖上印章，生成一幅挂轴。",
+      "links": [
+        {
+          "label": "原帖内试玩",
+          "url": "https://xhslink.com/o/8hySlPrtgy4"
+        }
+      ],
+      "inApp": true,
+      "image": {
+        "src": "assets/projects/poetry-in-ink.jpg",
+        "alt": "《落笔成诗》卷轴上写着「林晚」，左侧配有诗句和两枚朱印。",
+        "credit": "小月的AI实验室 · 小红书原帖视频封面",
+        "creditUrl": "https://xhslink.com/o/8hySlPrtgy4"
+      }
     }
   ]
 }

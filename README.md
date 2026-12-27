@@ -35,6 +35,8 @@
 | <img src="docs/assets/projects/one-stroke-biang.webp" alt="卷轴上展示笔画繁多的「𰻞」字和得分挑战。" width="104"> | **一笔写𰻞**<br>惊局工作室 | 挑战一笔写完复杂的「𰻞」（biáng）字，写完看得分，再和其他玩家比一比。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0d4113000000001c031767?xsec_token=ABC0LQmQWLu6gjiAdF2LukBvGfC4qUlCpIzO2obHj0o4E=&xsec_source=>) |
 | <img src="docs/assets/projects/ink-reveal-quiz.webp" alt="手指擦开墨迹，露出一部分笔画，四周摆着「木」「本」「未」「末」四张字牌。" width="104"> | **墨字闯关**<br>小工具创新院 | 擦开墨迹，凭露出的几笔猜字。擦得越少，猜对得分越高。每局 60 秒，连对五题还能加时。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a4e5a000000002b03ffeb?xsec_token=ABfi1pNNL6_O43L6QlRuKfmYFLQJv7EiTxzLTEmDWe6Z8=&xsec_source=>) |
 | <img src="docs/assets/projects/character-battle.webp" alt="《字阵无双》封面，金色的「李世民」被「兵」「骑」「盾」包围，下方排着三个「风」字。" width="104"> | **字阵无双**<br>小工具创新院 | 操控武将的名字，迎战由「兵」「骑」「盾」组成的字潮。转动转盘凑齐三个相同的字，搭配六个字诀闯过十二幕。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b0a4f2100000000160187c4?xsec_token=ABfi1pNNL6_O43L6QlRuKfmd4UyPP8Trcorep_6mWbRMo=&xsec_source=>) |
+| <img src="docs/assets/projects/one-stroke-challenge.jpg" alt="米字格里是浅灰色的「山」字，黑色笔迹中有一条红线，标出一笔写完的路径。" width="104"> | **一笔书**<br>黄姐向前冲 | 在米字格里一笔写完范字，看得分，再挑战下一关。 | [原帖内试玩](<https://xhslink.com/o/3uxiJ0WPhkb>) |
+| <img src="docs/assets/projects/hundred-ways-of-love.jpg" alt="卷轴上是东晋王羲之传本的「愛」字，右下方有一枚写着「啟」的红色印章。" width="104"> | **愛字帖**<br>老皮PikaFun | 从历代碑帖里的一百个「愛」字中，每次抽五个猜书体。答完可以查书家和出处，长按盖印收藏。 | [原帖内试玩](<https://xhslink.com/o/FOkmewTBJm>) |
 
 ### 书写与创作
 
@@ -59,6 +61,9 @@
 | <img src="docs/assets/projects/one-character-one-world.webp" alt="青绿色水墨纹理上竖写着「一字一世界」。" width="104"> | **一字一世界**<br>有点意思 | 在屏幕上写下一个汉字，看笔迹流动、重组，逐渐长成山水或花木。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b153b70000000001600ace5?xsec_token=AB5RyBx3PEqGleehMbNLVWwMMZ0NHGM20lnlW3Sf9dB9c=&xsec_source=>) |
 | <img src="docs/assets/projects/compose-calligraphy.webp" alt="集字工具展示竖排书法作品，正文两侧有落款和印章。" width="104"> | **书法集字**<br>路小飞Ai编程实践 | 输入文字，选好字体和纸张，调整章法、落款和印章，保存为一幅书法作品。 | [原帖内试玩](<https://www.rednote.com/discovery/item/6b14c1d7000000002a0040af?xsec_token=ABfw2aoTHyYOg9ggJd2pR-BJ7Y1oOzaoHw_0hOtK3Zqps=&xsec_source=pc_user>) |
 | <img src="docs/assets/projects/nib-and-rule-guidelines.jpg" alt="Nib & Rule 西文书法辅助线设置界面，右侧预览字身高 4 毫米、倾角 55° 的练习纸。" width="104"> | **Nib & Rule 西文书法辅助线**<br>ayoporridge | 设置字身高度和斜线角度，下载带基线、字身线和斜线的西文书法练习纸 PDF。 | [生成练习纸](<https://paper.arjo.us.ci/zh/calligraphy-guidelines>) |
+| <img src="docs/assets/projects/diemo-calligraphy.jpg" alt="《叠墨书法》把第 1 遍和第 14 遍临写的「西」字并排展示。" width="104"> | **叠墨书法**<br>明川 | 把临字和范字叠在一起，拖动滑块对比笔画，也可以并排看自己前后几次的临写。 | [小红书原帖](<https://xhslink.com/o/9AT4MVIrP3N>) |
+| <img src="docs/assets/projects/retro-handwriting.jpg" alt="画布上用颗粒状的笔画写出「冬」字，左侧是调节笔触的面板。" width="104"> | **复古手写字体工具**<br>设计师毫克 | 在画布上写一个字，调节颗粒大小和疏密，让笔画带上复古的印刷质感。 | [小红书原帖](<https://xhslink.com/o/4NV9dxHCHpq>) |
+| <img src="docs/assets/projects/poetry-in-ink.jpg" alt="《落笔成诗》卷轴上写着「林晚」，左侧配有诗句和两枚朱印。" width="104"> | **落笔成诗**<br>小月的AI实验室 | 选一种笔触描写汉字，再到墨池里捞一句诗，盖上印章，生成一幅挂轴。 | [原帖内试玩](<https://xhslink.com/o/8hySlPrtgy4>) |
 
 ### 笔迹与声音
 
